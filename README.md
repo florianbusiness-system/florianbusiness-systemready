@@ -1,2 +1,0 @@
-# florianbusiness-systemready
-Pos sistema
